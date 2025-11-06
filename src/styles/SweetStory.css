@@ -1,0 +1,2041 @@
+/* --- SweetStory.css --- */
+/* Section Title */
+.sweet-story {
+  position: absolute;
+  width: auto;
+  top: 880px !important;
+  left: 51px;
+  opacity: 1;
+  font-family: 'Josefin Sans', Arial, sans-serif;
+  font-weight: 300;
+  font-size: 35px;
+  text-transform: uppercase;
+  color: #9B7C38;
+  background: none;
+  margin: 0;
+  padding: 0;
+  z-index: 10;
+}
+
+.sweet-story-section {
+  position: absolute;
+  top: 800px;
+  left: 52px;
+  width: calc(100vw - 104px);
+  z-index: 10;
+  background: none;
+}
+
+.sweet-story-title {
+  font-family: 'Bricolage Grotesque', sans-serif;
+  font-weight: 350;
+  font-size: 35px;
+  color: #9B7C38;
+  margin-bottom: 25px;
+  line-height: 100%;
+  text-transform: uppercase;
+}
+
+/* Tabs */
+.sweet-story-tabs {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  margin: 13px 0 33px 10px;
+  white-space: nowrap;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.sweet-tab {
+  border-radius: 80px;
+  background: none;
+  border: none;
+  font-family: 'Bricolage Grotesque', sans-serif;
+  font-size: 18px;
+  color: #969696;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+  padding: 5px 18px;
+  height: 40px;
+}
+
+.sweet-tab.active {
+  background: #F6DBE0;
+  color: #2A110A;
+  font-weight: 500;
+  box-shadow: 0 8px 8px rgba(246,219,224,0.15);
+}
+
+.sweet-viewall {
+  margin-left: auto;
+  font-size: 16px;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+/* ✅ New Grid */
+.sweetstory-card-grid {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 20px;
+  justify-content: flex-start;
+  overflow-x: auto;
+  padding: 10px 20px;
+  scroll-behavior: smooth;
+}
+
+.sweetstory-card-grid::-webkit-scrollbar {
+  height: 8px;
+}
+.sweetstory-card-grid::-webkit-scrollbar-thumb {
+  background: #ccc;
+  border-radius: 4px;
+}
+
+/* ✅ Card */
+.sweetstory-card {
+  width: 300px !important;
+  min-width: 250px;
+  height: 370px;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 2px 16px rgba(42, 17, 10, 0.07);
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  transition: box-shadow 0.2s, transform 0.2s;
+}
+
+.sweetstory-card:hover {
+  box-shadow: 0 4px 24px rgba(42, 17, 10, 0.13);
+  transform: translateY(-5px);
+}
+
+/* Heart Icon */
+.sweetstory-card-heart {
+  position: absolute;
+   width: 35px !important;
+    height: 35px !important;
+    top: 20px !important;
+    left: 20px !important;
+  opacity: 1;
+  transform: rotate(0deg);
+  background: #fff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: box-shadow 0.18s, transform 0.13s cubic-bezier(0.4,0,0.2,1);
+}
+.sweetstory-card-heart:hover {
+  transform: scale(1.1);
+}
+.sweetstory-card-heart.liked svg path {
+  fill: #F1A8B6;
+  stroke: #F1A8B6;
+}
+.sweetstory-card-heart.animate {
+  animation: heart-pop 0.4s ease;
+}
+@keyframes heart-pop {
+  0% { transform: scale(1); }
+  30% { transform: scale(1.3); }
+  60% { transform: scale(0.9); }
+  100% { transform: scale(1); }
+}
+
+.sweetstory-card-heart svg {
+ width: 25px !important;
+    height: 25px !important;
+   justify-content: center !important;
+    align-items: center !important;
+  position: absolute;
+  opacity: 1;
+  transform: rotate(0deg);
+  stroke: #F1A8B6;
+  fill: none;
+}
+
+/* Bag Icon */
+.sweetstory-card-bag {
+ position: absolute;
+ width: 48px !important;
+    height: 48px !important;
+    top: 300px !important;
+    left: 230px !important;
+  opacity: 1;
+  transform: rotate(0deg);
+  background:#f5d5db;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: box-shadow 0.18s, transform 0.13s cubic-bezier(0.4,0,0.2,1);
+}
+.sweetstory-card-bag:hover {
+  transform: scale(1.1);
+}
+.sweetstory-card-bag.bag-animate {
+  transform: scale(0.9);
+}
+
+/* Image */
+.sweetstory-card-img {
+  width: 100%;
+  height: 260px !important;
+  object-fit: cover;
+  border-radius: 12px 12px 0 0;
+}
+
+/* Body */
+.sweetstory-card-body {
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.sweetstory-card-title {
+  font-family: 'Bricolage Grotesque', sans-serif;
+  font-size: 18px;
+  color:#2A110A;
+  margin-top: 10px;
+}
+
+.sweetstory-card-price {
+  font-family: 'Bricolage Grotesque', sans-serif;
+  font-size: 18px;
+  font-weight: 600;
+  color:#2A110A;
+ bottom: 5px;
+  position: relative;
+}
+.sweetstory-card-weight{
+  font-family: 'Bricolage Grotesque', Arial, sans-serif;
+  font-size: 18px;
+  color: #2A110A;
+  font-weight: 400;
+  margin-bottom:0;
+  margin-top: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  bottom:3px;
+  position: relative;
+}
+
+/* ===== RESPONSIVE DESIGN ===== */
+
+
+
+/* Large Desktop (1400px and above) */
+@media (min-width:2560px) {
+  .sweet-story-section {
+    top: 1700px !important;
+    left: 80px;
+    width: calc(100vw - 160px);
+    max-width: none;
+    overflow: hidden;
+  }
+  
+  .sweet-story-title {
+   font-size: 78px;
+    margin-bottom: 56px;
+    width: 1200px;
+  }
+  
+  .sweet-story-tabs {
+    gap: 74px;
+    margin-bottom: 30px;
+    
+  }
+  
+  .sweet-tab {
+     font-size: 34px !important;
+    padding: 2px 30px 30px 30px !important;
+    height: 52px !important;
+    white-space: nowrap !important;
+
+  }
+  
+  .sweet-viewall {
+   font-size: 30px;
+  }
+  
+  .sweetstory-card-grid {
+    grid-template-columns: repeat(4, 320px);
+    gap: 260px
+  }
+  
+  .sweetstory-card1-grid-item,
+  .sweetstory-card2-grid-item,
+  .sweetstory-card3-grid-item,
+  .sweetstory-card4-grid-item {
+    width: 530px;
+    height: 500px;
+  }
+  
+  .sweetstory-card1-img,
+  .sweetstory-card2-img,
+  .sweetstory-card3-img,
+  .sweetstory-card4-img {
+    height: 350px;
+    width: auto;
+  }
+  
+  .sweetstory-card1-title,
+  .sweetstory-card2-title,
+  .sweetstory-card3-title,
+  .sweetstory-card4-title {
+    font-size: 24px;
+  }
+  
+  .sweetstory-card1-price,
+  .sweetstory-card2-price,
+  .sweetstory-card3-price,
+  .sweetstory-card4-price {
+    font-size: 26px;
+  }
+  .sweetstory-card1-bag,
+  .sweetstory-card2-bag, 
+  .sweetstory-card3-bag, 
+  .sweetstory-card4-bag
+  {
+    width: 62px !important;
+    height: 62px !important;
+    top: -30px !important;
+    left: 400px !important;
+  } 
+  .sweetstory-card1-bag svg,
+  .sweetstory-card2-bag svg,
+  .sweetstory-card3-bag svg,
+  .sweetstory-card4-bag svg
+   {
+    width: 34px !important;
+    height: 34px !important;
+    justify-content: center !important;
+    align-items: center !important;
+   }
+   .sweetstory-card1-heart svg,
+   .sweetstory-card2-heart svg ,
+   .sweetstory-card3-heart svg ,
+   .sweetstory-card4-heart svg
+    {
+     width: 38px !important;
+     height: 39px !important;
+     justify-content: center !important;
+     align-items: center !important;
+
+   }
+   .sweetstory-card1-heart,
+   .sweetstory-card2-heart,
+   .sweetstory-card3-heart,
+   .sweetstory-card4-heart
+   {
+     width: 46px !important;
+     height: 47px !important;
+     top: 20px !important;
+     left: 20px !important;
+
+   }
+
+
+}
+@media (min-width: 1280px) and (max-width: 1399px) {
+  .sweet-story-section {
+    top: 900px;
+    left: 60px;
+    width: calc(100vw - 120px);
+  }
+  
+  .sweet-story-title {
+    font-size: 38px;
+    margin-bottom: 28px;
+  }
+  
+  .sweet-story-tabs {
+    gap: 55px;
+    margin-bottom: 35px;
+  }
+  
+  .sweet-tab {
+    font-size: 19px;
+    padding: 11px 9px;
+    height: 42px;
+  }
+  
+  .sweetstory-card-grid {
+    grid-template-columns: repeat(4, 300px);
+    gap: 50px;
+  }
+  
+}
+
+/* Desktop (1200px - 1399px) */
+@media (min-width: 1200px) and (max-width: 1279px) {
+  .sweet-story-section {
+    top: 900px;
+    left: 60px;
+    width: calc(100vw - 120px);
+  }
+  
+  .sweet-story-title {
+    font-size: 38px;
+    margin-bottom: 28px;
+  }
+  
+  .sweet-story-tabs {
+    gap: 55px;
+    margin-bottom: 35px;
+  }
+  
+  .sweet-tab {
+    font-size: 19px;
+    padding: 11px 9px;
+    height: 42px;
+  }
+  
+  .sweet-viewall {
+    font-size: 17px;
+  }
+  
+  .sweetstory-card-grid {
+    grid-template-columns: repeat(4, 300px);
+    gap: 50px;
+  }
+  
+  .sweetstory-card1-grid-item,
+  .sweetstory-card2-grid-item,
+  .sweetstory-card3-grid-item,
+  .sweetstory-card4-grid-item {
+    width: 300px;
+    height: 380px;
+  }
+  
+  .sweetstory-card1-img,
+  .sweetstory-card2-img,
+  .sweetstory-card4-img {
+    width: 300px;
+    height: 310px;
+  }
+  
+  .sweetstory-card3-img {
+    width: 300px;
+    height: 280px;
+  }
+}
+
+/* Small Desktop (1024px - 1199px) */
+@media (min-width: 1024px) and (max-width: 1199px) {
+  .sweet-story-section {
+    top: 1400px !important;
+    left: 50px;
+    width: calc(100vw - 100px);
+  }
+  
+  .sweet-story-title {
+    font-size: 35px;
+    margin-bottom: 25px;
+  }
+  
+  .sweet-story-tabs {
+    gap: 49px;
+    margin-bottom: 33px;
+  }
+  
+  .sweet-tab {
+    font-size: 18px;
+    padding: 10px 8px;
+    height: 40px;
+  }
+  
+  .sweetstory-card-grid {
+    grid-template-columns: repeat(4, 280px);
+    gap: 45px;
+  }
+   
+  .sweetstory-card1-grid-item,
+  .sweetstory-card2-grid-item,
+  .sweetstory-card3-grid-item,
+  .sweetstory-card4-grid-item {
+    width: 300px;
+    height: 380px;
+  }
+  
+  .sweetstory-card1-img,
+  .sweetstory-card2-img,
+  .sweetstory-card4-img {
+    width: 300px;
+    height: 310px;
+  }
+  
+  .sweetstory-card3-img {
+    width: 300px;
+    height: 280px;
+  }
+}
+
+@media (min-width: 853px) and (max-width: 1023px) {
+  .sweet-story-section {
+    top: 1380px !important;
+    left: 40px;
+    width: calc(100vw - 80px);
+  }
+  
+  .sweet-story-title {
+    font-size: 36px;
+    margin-bottom: 26px;
+  }
+  
+  .sweet-story-tabs {
+    gap: 50px;
+    margin-bottom: 34px;
+  }
+  
+  .sweet-tab {
+    font-size: 19px;
+    padding: 11px 9px;
+    height: 42px;
+  }
+  
+  .sweetstory-card-grid {
+    grid-template-columns: repeat(4, 290px);
+    gap: 48px;
+  }
+   
+  .sweetstory-card1-grid-item,
+  .sweetstory-card2-grid-item,
+  .sweetstory-card3-grid-item,
+  .sweetstory-card4-grid-item {
+    width: 300px;
+    height: 380px;
+  }
+  
+  .sweetstory-card1-img,
+  .sweetstory-card2-img,
+  .sweetstory-card4-img {
+    width: 300px;
+    height: 310px;
+  }
+  
+  .sweetstory-card3-img {
+    width: 300px;
+    height: 280px;
+  }
+  
+}
+
+@media (min-width: 820px) and (max-width:852px) {
+  .sweet-story-section {
+    top: 1250px !important;
+    left: 40px;
+    width: calc(100vw - 80px);
+  }
+  
+  .sweet-story-title {
+    font-size: 34px;
+    margin-bottom: 24px;
+  }
+  
+  .sweet-story-tabs {
+    gap: 45px;
+    margin-bottom: 32px;
+  }
+  
+  .sweet-tab {
+    font-size: 18px;
+    padding: 10px 8px;
+    height: 40px;
+  }
+  
+  .sweetstory-card-grid {
+    grid-template-columns: repeat(4, 270px);
+    gap: 42px;
+  }
+   
+  .sweetstory-card1-grid-item,
+  .sweetstory-card2-grid-item,
+  .sweetstory-card3-grid-item,
+  .sweetstory-card4-grid-item {
+    width: 300px;
+    height: 380px;
+  }
+  
+  .sweetstory-card1-img,
+  .sweetstory-card2-img,
+  .sweetstory-card4-img {
+    width: 300px;
+    height: 310px;
+  }
+  
+  .sweetstory-card3-img {
+    width: 300px;
+    height: 280px;
+  }
+  
+}
+
+@media (min-width: 768px) and (max-width: 819px) {
+  .sweet-story-section {
+    top: 1050px !important;
+    left: 40px;
+    width: calc(100vw - 80px);
+  }
+  
+  .sweet-story-title {
+    font-size: 32px;
+    margin-bottom: 22px;
+  }
+  
+  .sweet-story-tabs {
+    gap: 40px;
+    margin-bottom: 30px;
+  }
+  
+  .sweet-tab {
+    font-size: 17px;
+    padding: 9px 7px;
+    height: 38px;
+  }
+  
+  .sweetstory-card-grid {
+    grid-template-columns: repeat(4, 260px);
+    gap: 40px;
+  }
+   
+  .sweetstory-card1-grid-item,
+  .sweetstory-card2-grid-item,
+  .sweetstory-card3-grid-item,
+  .sweetstory-card4-grid-item {
+    width: 270px;
+    height: 380px;
+  }
+  
+  .sweetstory-card1-img,
+  .sweetstory-card2-img,
+  .sweetstory-card3-img,
+  .sweetstory-card4-img {
+    width: 270px;
+    height: 310px;
+  }
+
+}
+/* ===== MOBILE DEVICES ===== */
+
+/* Large Mobile (481px - 767px) */
+@media (min-width: 481px) and (max-width: 767px) {
+  .sweet-story-section {
+    top: 730px !important;
+    left: 20px;
+    right: 20px;
+    width: calc(100vw - 40px);
+    height: 280px;
+    overflow-y: visible;
+    max-width: none;
+  }
+  
+  .sweet-story-title {
+    font-size: 22px;
+    margin-bottom: 10px;
+  }
+  
+  .sweet-story-tabs {
+    gap: 15px;
+    margin-bottom: 15px;
+    overflow-x: auto;
+    padding-bottom: 5px;
+    margin-left: 5px;
+  }
+  
+  .sweet-tab {
+    font-size: 11px;
+    padding: 3px 2px;
+    height: 24px;
+    white-space: nowrap;
+    border-radius: 60px;
+  }
+  
+  .sweet-viewall {
+    font-size: 10px;
+  }
+  
+  .sweetstory-card-grid {
+    display: flex;
+    flex-direction: row;
+    gap: 12px;
+    overflow-x: auto;
+    overflow-y: visible;
+    scrollbar-width: thin;
+    -ms-overflow-style: auto;
+    padding-bottom: 20px;
+    margin-left: 5px;
+    margin-right: 20px;
+    scroll-behavior: smooth;
+  }
+  
+  .sweetstory-card-grid::-webkit-scrollbar {
+    display: block;
+    height: 6px;
+  }
+  
+  .sweetstory-card-grid::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 3px;
+  }
+  
+  .sweetstory-card-grid::-webkit-scrollbar-thumb {
+    background: #F6DBE0;
+    border-radius: 3px;
+  }
+  
+  .sweetstory-card-grid::-webkit-scrollbar-thumb:hover {
+    background: #F1A8B6;
+  }
+  
+  .sweetstory-card1-grid-item,
+  .sweetstory-card2-grid-item,
+  .sweetstory-card3-grid-item,
+  .sweetstory-card4-grid-item {
+    min-width: 180px;
+    width: 180px;
+    height: 240px;
+    border-radius: 6px;
+    flex-shrink: 0;
+  }
+  
+  .sweetstory-card1-img,
+  .sweetstory-card2-img,
+  .sweetstory-card4-img {
+    width: 180px;
+    height: 170px;
+    border-radius: 6px 6px 0 0;
+  }
+  
+  .sweetstory-card3-img {
+    width: 180px;
+    height: 140px;
+    border-radius: 6px 6px 0 0;
+  }
+  
+  .sweetstory-card1-title,
+  .sweetstory-card2-title,
+  .sweetstory-card3-title,
+  .sweetstory-card4-title {
+    font-size: 10px;
+  }
+  
+  .sweetstory-card1-price,
+  .sweetstory-card2-price,
+  .sweetstory-card3-price,
+  .sweetstory-card4-price {
+    font-size: 11px;
+  }
+  
+  .sweetstory-card1-body,
+  .sweetstory-card2-body,
+  .sweetstory-card3-body,
+  .sweetstory-card4-body {
+    padding: 10px 10px 15px 10px;
+  }
+  
+  .sweetstory-card1-heart,
+  .sweetstory-card2-heart,
+  .sweetstory-card3-heart,
+  .sweetstory-card4-heart {
+    width: 32px;
+    height: 32px;
+    top: 8px;
+    right: 8px;
+  }
+  
+  .sweetstory-card1-heart svg,
+  .sweetstory-card2-heart svg,
+  .sweetstory-card3-heart svg,
+  .sweetstory-card4-heart svg {
+    width: 20px;
+    height: 20px;
+  }
+  
+  .sweetstory-card1-bag,
+  .sweetstory-card2-bag,
+  .sweetstory-card3-bag,
+  .sweetstory-card4-bag {
+    width: 40px;
+    height: 40px;
+    bottom: 8px;
+    right: 8px;
+  }
+  
+  .sweetstory-card1-bag svg,
+  .sweetstory-card2-bag svg,
+  .sweetstory-card3-bag svg,
+  .sweetstory-card4-bag svg {
+    width: 20px;
+    height: 20px;
+  }
+}
+@media (min-width:430px) and (max-width: 480px) 
+{
+  .sweet-story-section {
+    top: 960px !important;
+    left: 15px;
+    right: 15px;
+    width: calc(100vw - 30px);
+    height: 280px;
+    overflow-y: visible;
+    max-width: none;
+  }
+  
+  .sweet-story-title {
+    font-size: 22px;
+    margin-bottom: 10px;
+  }
+  
+  .sweet-story-tabs {
+    gap: 16px;
+    margin-bottom: 16px;
+    overflow-x: auto;
+    padding-bottom: 5px;
+    margin-left: 5px;
+  }
+  
+  .sweet-tab {
+    font-size: 12px;
+    padding: 4px 3px;
+    height: 26px;
+    white-space: nowrap;
+    border-radius: 60px;
+  }
+  
+  .sweet-viewall {
+    font-size: 11px;
+  }
+  
+  .sweetstory-card-grid {
+    display: flex;
+    flex-direction: row;
+    gap: 14px;
+    overflow-x: auto;
+    overflow-y: visible;
+    scrollbar-width: thin;
+    -ms-overflow-style: auto;
+    padding-bottom: 20px;
+    margin-left: 5px;
+    margin-right: 15px;
+    scroll-behavior: smooth;
+  }
+  
+  .sweetstory-card-grid::-webkit-scrollbar {
+    display: block;
+    height: 6px;
+  }
+  
+  .sweetstory-card-grid::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 3px;
+  }
+  
+  .sweetstory-card-grid::-webkit-scrollbar-thumb {
+    background: #F6DBE0;
+    border-radius: 3px;
+  }
+  
+  .sweetstory-card-grid::-webkit-scrollbar-thumb:hover {
+    background: #F1A8B6;
+  }
+  
+  .sweetstory-card1-grid-item,
+  .sweetstory-card2-grid-item,
+  .sweetstory-card3-grid-item,
+  .sweetstory-card4-grid-item {
+    min-width: 170px;
+    width: 170px;
+    height: 230px;
+    border-radius: 6px;
+    flex-shrink: 0; 
+     }
+  
+  .sweetstory-card1-img,
+  .sweetstory-card2-img,
+  .sweetstory-card4-img {
+    width: 160px;
+    height: 150px;
+    border-radius: 5px 5px 0 0;
+  }
+  
+  .sweetstory-card3-img {
+    width: 160px;
+    height: 120px;
+    border-radius: 5px 5px 0 0;
+  }
+  
+  .sweetstory-card1-title,
+  .sweetstory-card2-title,
+  .sweetstory-card3-title,
+  .sweetstory-card4-title {
+    font-size: 9px;
+  }
+  
+  .sweetstory-card1-price,
+  .sweetstory-card2-price,
+  .sweetstory-card3-price,
+  .sweetstory-card4-price {
+    font-size: 10px;
+  }
+  
+  .sweetstory-card1-body,
+  .sweetstory-card2-body,
+  .sweetstory-card3-body,
+  .sweetstory-card4-body {
+    padding: 8px 8px 12px 8px;
+  }
+  
+  .sweetstory-card1-heart,
+  .sweetstory-card2-heart,
+  .sweetstory-card3-heart,
+  .sweetstory-card4-heart {
+    width: 28px;
+    height: 28px;
+    top: 6px;
+    right: 16px;
+  }
+  
+  .sweetstory-card1-heart svg,
+  .sweetstory-card2-heart svg,
+  .sweetstory-card3-heart svg,
+  .sweetstory-card4-heart svg {
+    width: 18px;
+    height: 18px;
+  }
+  
+  .sweetstory-card1-bag,
+  .sweetstory-card2-bag,
+  .sweetstory-card3-bag,
+  .sweetstory-card4-bag {
+    width: 36px;
+    height: 36px;
+    bottom: 6px;
+    right: 6px;
+  }
+  
+  .sweetstory-card1-bag svg,
+  .sweetstory-card2-bag svg,
+  .sweetstory-card3-bag svg,
+  .sweetstory-card4-bag svg {
+    width: 18px;
+    height: 18px;
+  }  
+  
+}
+@media (min-width: 390px) and (max-width: 428px) {
+  .sweet-story-section {
+    top: 850px !important;
+    left: 15px;
+    right: 15px;
+    width: calc(100vw - 30px);
+    height: 270px;
+    overflow-y: visible;
+    max-width: none;
+  }
+  
+  .sweet-story-title {
+    font-size: 21px;
+    margin-bottom: 9px;
+  }
+  
+  .sweet-story-tabs {
+    gap: 14px;
+    margin-bottom: 14px;
+    overflow-x: auto;
+    padding-bottom: 5px;
+    margin-left: 4px;
+  }
+  
+  .sweet-tab {
+    font-size: 11px;
+    padding: 3px 2px;
+    height: 24px;
+    white-space: nowrap;
+    border-radius: 60px;
+  }
+  
+  .sweet-viewall {
+    font-size: 10px;
+  }
+  
+  .sweetstory-card-grid {
+    display: flex;
+    flex-direction: row;
+    gap: 12px;
+    overflow-x: auto;
+    overflow-y: visible;
+    scrollbar-width: thin;
+    -ms-overflow-style: auto;
+    padding-bottom: 20px;
+    margin-left: 4px;
+    margin-right: 15px;
+    scroll-behavior: smooth;
+  }
+  
+  .sweetstory-card-grid::-webkit-scrollbar {
+    display: block;
+    height: 6px;
+  }
+  
+  .sweetstory-card-grid::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 3px;
+  }
+  
+  .sweetstory-card-grid::-webkit-scrollbar-thumb {
+    background: #F6DBE0;
+    border-radius: 3px;
+  }
+  
+  .sweetstory-card-grid::-webkit-scrollbar-thumb:hover {
+    background: #F1A8B6;
+  }
+  .sweetstory-card1-grid-item,
+  .sweetstory-card2-grid-item,
+  .sweetstory-card3-grid-item,
+  .sweetstory-card4-grid-item {
+    min-width: 170px;
+    width: 170px;
+    height: 230px;
+    border-radius: 6px;
+    flex-shrink: 0; 
+     }
+  
+  .sweetstory-card1-img,
+  .sweetstory-card2-img,
+  .sweetstory-card4-img {
+    width: 160px;
+    height: 150px;
+    border-radius: 5px 5px 0 0;
+  }
+  
+  .sweetstory-card3-img {
+    width: 160px;
+    height: 120px;
+    border-radius: 5px 5px 0 0;
+  }
+  
+  .sweetstory-card1-title,
+  .sweetstory-card2-title,
+  .sweetstory-card3-title,
+  .sweetstory-card4-title {
+    font-size: 9px;
+  }
+  
+  .sweetstory-card1-price,
+  .sweetstory-card2-price,
+  .sweetstory-card3-price,
+  .sweetstory-card4-price {
+    font-size: 10px;
+  }
+  
+  .sweetstory-card1-body,
+  .sweetstory-card2-body,
+  .sweetstory-card3-body,
+  .sweetstory-card4-body {
+    padding: 8px 8px 12px 8px;
+  }
+  
+  .sweetstory-card1-heart,
+  .sweetstory-card2-heart,
+  .sweetstory-card3-heart,
+  .sweetstory-card4-heart {
+    width: 28px;
+    height: 28px;
+    top: 6px;
+    right: 16px;
+  }
+  
+  .sweetstory-card1-heart svg,
+  .sweetstory-card2-heart svg,
+  .sweetstory-card3-heart svg,
+  .sweetstory-card4-heart svg {
+    width: 18px;
+    height: 18px;
+  }
+  
+  .sweetstory-card1-bag,
+  .sweetstory-card2-bag,
+  .sweetstory-card3-bag,
+  .sweetstory-card4-bag {
+    width: 36px;
+    height: 36px;
+    bottom: 6px;
+    right: 6px;
+  }
+  
+  .sweetstory-card1-bag svg,
+  .sweetstory-card2-bag svg,
+  .sweetstory-card3-bag svg,
+  .sweetstory-card4-bag svg {
+    width: 18px;
+    height: 18px;
+  }  
+  
+}
+
+
+/* iPhone XR and similar devices (414px) */
+@media (min-width: 412px) and (max-width: 429px) {
+  .sweet-story-section {
+    top: 950px !important;
+    left: 20px;
+    width: calc(100vw - 40px);
+    height: 280px;
+    overflow-y: visible;
+  }
+  
+  .sweet-story {
+    top: 920px !important;
+  }
+}
+
+/* iPhone XR specific targeting */
+@media screen and (device-width: 414px)  {
+  .sweet-story-section {
+    top: 920px !important;
+  }
+  
+  .sweet-story {
+    top: 920px !important;
+  }
+}
+
+
+/* Medium Mobile (375px - 480px) */
+@media (min-width: 370px) and (max-width: 389px) {
+  .sweet-story-section {
+    top: 730px !important;
+    left: 15px;
+    right: 15px;
+    width: calc(100vw - 30px);
+    height: 260px;
+    overflow-y: visible;
+    max-width: none;
+  }
+  
+  .sweet-story-title {
+    font-size: 20px;
+    margin-bottom: 8px;
+  }
+  
+  .sweet-story-tabs {
+    gap: 12px;
+    margin-bottom: 12px;
+    overflow-x: auto;
+    padding-bottom: 5px;
+    margin-left: 3px;
+  }
+  
+  .sweet-tab {
+    font-size: 10px;
+    padding: 2px 1px;
+    height: 22px;
+    white-space: nowrap;
+    border-radius: 50px;
+  }
+  
+  .sweet-viewall {
+    font-size: 9px;
+  }
+  
+  .sweetstory-card-grid {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    overflow-x: auto;
+    overflow-y: visible;
+    scrollbar-width: thin;
+    -ms-overflow-style: auto;
+    padding-bottom: 20px;
+    margin-left: 3px;
+    margin-right: 15px;
+    scroll-behavior: smooth;
+  }
+  
+  .sweetstory-card-grid::-webkit-scrollbar {
+    display: block;
+    height: 6px;
+  }
+  
+  .sweetstory-card-grid::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 3px;
+  }
+  
+  .sweetstory-card-grid::-webkit-scrollbar-thumb {
+    background: #F6DBE0;
+    border-radius: 3px;
+  }
+  
+  .sweetstory-card-grid::-webkit-scrollbar-thumb:hover {
+    background: #F1A8B6;
+  }
+  
+  .sweetstory-card1-grid-item,
+  .sweetstory-card2-grid-item,
+  .sweetstory-card3-grid-item,
+  .sweetstory-card4-grid-item {
+    min-width: 160px;
+    width: 160px;
+    height: 220px;
+    border-radius: 5px;
+    flex-shrink: 0;
+  }
+  
+  .sweetstory-card1-img,
+  .sweetstory-card2-img,
+  .sweetstory-card4-img {
+    width: 160px;
+    height: 150px;
+    border-radius: 5px 5px 0 0;
+  }
+  
+  .sweetstory-card3-img {
+    width: 160px;
+    height: 120px;
+    border-radius: 5px 5px 0 0;
+  }
+  
+  .sweetstory-card1-title,
+  .sweetstory-card2-title,
+  .sweetstory-card3-title,
+  .sweetstory-card4-title {
+    font-size: 9px;
+  }
+  
+  .sweetstory-card1-price,
+  .sweetstory-card2-price,
+  .sweetstory-card3-price,
+  .sweetstory-card4-price {
+    font-size: 10px;
+  }
+  
+  .sweetstory-card1-body,
+  .sweetstory-card2-body,
+  .sweetstory-card3-body,
+  .sweetstory-card4-body {
+    padding: 8px 8px 12px 8px;
+  }
+  
+  .sweetstory-card1-heart,
+  .sweetstory-card2-heart,
+  .sweetstory-card3-heart,
+  .sweetstory-card4-heart {
+    width: 28px;
+    height: 28px;
+    top: 6px;
+    right: 6px;
+  }
+  
+  .sweetstory-card1-heart svg,
+  .sweetstory-card2-heart svg,
+  .sweetstory-card3-heart svg,
+  .sweetstory-card4-heart svg {
+    width: 18px;
+    height: 18px;
+  }
+  
+  .sweetstory-card1-bag,
+  .sweetstory-card2-bag,
+  .sweetstory-card3-bag,
+  .sweetstory-card4-bag {
+    width: 36px;
+    height: 36px;
+    bottom: 6px;
+    right: 6px;
+  }
+  
+  .sweetstory-card1-bag svg,
+  .sweetstory-card2-bag svg,
+  .sweetstory-card3-bag svg,
+  .sweetstory-card4-bag svg {
+    width: 18px;
+    height: 18px;
+  }
+}
+
+/* Small Mobile (320px - 374px) */
+@media (min-width: 345px) and (max-width: 369px) {
+  .sweet-story-section {
+    top: 750px !important;
+    left: 10px;
+    right: 10px;
+    width: calc(100vw - 20px);
+    height: 240px;
+    overflow-y: visible;
+    max-width: none;
+  }
+  
+  .sweet-story-title {
+    font-size: 18px;
+    margin-bottom: 6px;
+  }
+  
+  .sweet-story-tabs {
+    gap: 10px;
+    margin-bottom: 10px;
+    overflow-x: auto;
+    padding-bottom: 5px;
+    margin-left: 2px;
+  }
+  
+  .sweet-tab {
+    font-size: 9px;
+    padding: 2px 1px;
+    height: 20px;
+    white-space: nowrap;
+    border-radius: 40px;
+  }
+  
+  .sweet-viewall {
+    font-size: 8px;
+  }
+  
+  .sweetstory-card-grid {
+    display: flex;
+    flex-direction: row;
+    gap: 8px;
+    overflow-x: auto;
+    overflow-y: visible;
+    scrollbar-width: thin;
+    -ms-overflow-style: auto;
+    padding-bottom: 20px;
+    margin-left: 2px;
+    margin-right: 10px;
+    scroll-behavior: smooth;
+  }
+  
+  .sweetstory-card-grid::-webkit-scrollbar {
+    display: block;
+    height: 6px;
+  }
+  
+  .sweetstory-card-grid::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 3px;
+  }
+  
+  .sweetstory-card-grid::-webkit-scrollbar-thumb {
+    background: #F6DBE0;
+    border-radius: 3px;
+  }
+  
+  .sweetstory-card-grid::-webkit-scrollbar-thumb:hover {
+    background: #F1A8B6;
+  }
+  
+  .sweetstory-card1-grid-item,
+  .sweetstory-card2-grid-item,
+  .sweetstory-card3-grid-item,
+  .sweetstory-card4-grid-item {
+    min-width: 140px;
+    width: 140px;
+    height: 200px;
+    border-radius: 4px;
+    flex-shrink: 0;
+  }
+  
+  .sweetstory-card1-img,
+  .sweetstory-card2-img,
+  .sweetstory-card4-img {
+    width: 140px;
+    height: 130px;
+    border-radius: 4px 4px 0 0;
+  }
+  
+  .sweetstory-card3-img {
+    width: 140px;
+    height: 100px;
+    border-radius: 4px 4px 0 0;
+  }
+  
+  .sweetstory-card1-title,
+  .sweetstory-card2-title,
+  .sweetstory-card3-title,
+  .sweetstory-card4-title {
+    font-size: 8px;
+  }
+  
+  .sweetstory-card1-price,
+  .sweetstory-card2-price,
+  .sweetstory-card3-price,
+  .sweetstory-card4-price {
+    font-size: 9px;
+  }
+  
+  .sweetstory-card1-body,
+  .sweetstory-card2-body,
+  .sweetstory-card3-body,
+  .sweetstory-card4-body {
+    padding: 6px 6px 10px 6px;
+  }
+  
+  .sweetstory-card1-heart,
+  .sweetstory-card2-heart,
+  .sweetstory-card3-heart,
+  .sweetstory-card4-heart {
+    width: 24px;
+    height: 24px;
+    top: 4px;
+    right: 4px;
+  }
+  
+  .sweetstory-card1-heart svg,
+  .sweetstory-card2-heart svg,
+  .sweetstory-card3-heart svg,
+  .sweetstory-card4-heart svg {
+    width: 16px;
+    height: 16px;
+  }
+  
+  .sweetstory-card1-bag,
+  .sweetstory-card2-bag,
+  .sweetstory-card3-bag,
+  .sweetstory-card4-bag {
+    width: 32px;
+    height: 32px;
+    bottom: 4px;
+    right: 4px;
+  }
+  
+  .sweetstory-card1-bag svg,
+  .sweetstory-card2-bag svg,
+  .sweetstory-card3-bag svg,
+  .sweetstory-card4-bag svg {
+    width: 16px;
+    height: 16px;
+  }
+}
+@media (min-width: 320px) and (max-width: 344px) {
+  .sweet-story-section {
+    top: 900px !important;
+    left: 8px;
+    right: 8px;
+    width: calc(100vw - 16px);
+    height: 220px;
+    overflow-y: visible;
+    max-width: none;
+  }
+  
+  .sweet-story-title {
+    font-size: 17px;
+    margin-bottom: 5px;
+  }
+  
+  .sweet-story-tabs {
+    gap: 8px;
+    margin-bottom: 8px;
+    overflow-x: auto;
+    padding-bottom: 5px;
+    margin-left: 1px;
+  }
+  
+  .sweet-tab {
+    font-size: 8px;
+    padding: 1px 1px;
+    height: 18px;
+    white-space: nowrap;
+    border-radius: 30px;
+  }
+  
+  .sweet-viewall {
+    font-size: 7px;
+  }
+  
+  .sweetstory-card-grid {
+    display: flex;
+    flex-direction: row;
+    gap: 6px;
+    overflow-x: auto;
+    overflow-y: visible;
+    scrollbar-width: thin;
+    -ms-overflow-style: auto;
+    padding-bottom: 20px;
+    margin-left: 1px;
+    margin-right: 8px;
+    scroll-behavior: smooth;
+  }
+  
+  .sweetstory-card-grid::-webkit-scrollbar {
+    display: block;
+    height: 6px;
+  }
+  
+  .sweetstory-card-grid::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 3px;
+  }
+  
+  .sweetstory-card-grid::-webkit-scrollbar-thumb {
+    background: #F6DBE0;
+    border-radius: 3px;
+  }
+  
+  .sweetstory-card-grid::-webkit-scrollbar-thumb:hover {
+    background: #F1A8B6;
+  }
+  
+}
+
+/* Extra Small Mobile (below 320px) */
+@media (max-width: 319px) {
+  .sweet-story-section {
+    top: 540px;
+    left: 8px;
+    right: 8px;
+    width: calc(100vw - 16px);
+    height: 220px;
+    overflow-y: visible;
+    max-width: none;
+  }
+  
+  .sweet-story-title {
+    font-size: 16px;
+    margin-bottom: 5px;
+  }
+  
+  .sweet-story-tabs {
+    gap: 8px;
+    margin-bottom: 8px;
+    overflow-x: auto;
+    padding-bottom: 5px;
+    margin-left: 1px;
+  }
+  
+  .sweet-tab {
+    font-size: 8px;
+    padding: 1px 1px;
+    height: 18px;
+    white-space: nowrap;
+    border-radius: 30px;
+  }
+  
+  .sweet-viewall {
+    font-size: 7px;
+  }
+  
+  .sweetstory-card-grid {
+    display: flex;
+    flex-direction: row;
+    gap: 6px;
+    overflow-x: auto;
+    overflow-y: visible;
+    scrollbar-width: thin;
+    -ms-overflow-style: auto;
+    padding-bottom: 20px;
+    margin-left: 1px;
+    margin-right: 8px;
+    scroll-behavior: smooth;
+  }
+  
+  .sweetstory-card-grid::-webkit-scrollbar {
+    display: block;
+    height: 6px;
+  }
+  
+  .sweetstory-card-grid::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 3px;
+  }
+  
+  .sweetstory-card-grid::-webkit-scrollbar-thumb {
+    background: #F6DBE0;
+    border-radius: 3px;
+  }
+  
+  .sweetstory-card-grid::-webkit-scrollbar-thumb:hover {
+    background: #F1A8B6;
+  }
+  
+  .sweetstory-card1-grid-item,
+  .sweetstory-card2-grid-item,
+  .sweetstory-card3-grid-item,
+  .sweetstory-card4-grid-item {
+    min-width: 120px;
+    width: 120px;
+    height: 180px;
+    border-radius: 3px;
+    flex-shrink: 0;
+  }
+  
+  .sweetstory-card1-img,
+  .sweetstory-card2-img,
+  .sweetstory-card4-img {
+    width: 120px;
+    height: 110px;
+    border-radius: 3px 3px 0 0;
+  }
+  
+  .sweetstory-card3-img {
+    width: 120px;
+    height: 80px;
+    border-radius: 3px 3px 0 0;
+  }
+  
+  .sweetstory-card1-title,
+  .sweetstory-card2-title,
+  .sweetstory-card3-title,
+  .sweetstory-card4-title {
+    font-size: 7px;
+  }
+  
+  .sweetstory-card1-price,
+  .sweetstory-card2-price,
+  .sweetstory-card3-price,
+  .sweetstory-card4-price {
+    font-size: 8px;
+  }
+  
+  .sweetstory-card1-body,
+  .sweetstory-card2-body,
+  .sweetstory-card3-body,
+  .sweetstory-card4-body {
+    padding: 4px 4px 8px 4px;
+  }
+  
+  .sweetstory-card1-heart,
+  .sweetstory-card2-heart,
+  .sweetstory-card3-heart,
+  .sweetstory-card4-heart {
+    width: 20px;
+    height: 20px;
+    top: 3px;
+    right: 3px;
+  }
+  
+  .sweetstory-card1-heart svg,
+  .sweetstory-card2-heart svg,
+  .sweetstory-card3-heart svg,
+  .sweetstory-card4-heart svg {
+    width: 14px;
+    height: 14px;
+  }
+  
+  .sweetstory-card1-bag,
+  .sweetstory-card2-bag,
+  .sweetstory-card3-bag,
+  .sweetstory-card4-bag {
+    width: 28px;
+    height: 28px;
+    bottom: 3px;
+    right: 3px;
+  }
+  
+  .sweetstory-card1-bag svg,
+  .sweetstory-card2-bag svg,
+  .sweetstory-card3-bag svg,
+  .sweetstory-card4-bag svg {
+    width: 14px;
+    height: 14px;
+  }
+}
+
+/* 360px Specific Responsive Design */
+@media (max-width: 360px) {
+  .sweet-story-section {
+    top: 820px;
+    left: 11px;
+    right: 12px;
+    width: calc(100vw - 24px);
+    height: 230px;
+    overflow-y: visible;
+    max-width: none;
+  }
+  
+  .sweet-story-title {
+    font-size: 17px;
+    margin-bottom: 6px;
+  }
+  
+  .sweet-story-tabs {
+    gap: 9px;
+    margin-bottom: 9px;
+    overflow-x: auto;
+    padding-bottom: 5px;
+    margin-left: 2px;
+  }
+  
+  .sweet-tab {
+    font-size: 9px;
+    padding: 2px 1px;
+    height: 19px;
+    white-space: nowrap;
+    border-radius: 35px;
+  }
+  
+  .sweet-viewall {
+    font-size: 8px;
+  }
+  
+  .sweetstory-card-grid {
+    display: flex;
+    flex-direction: row;
+    gap: 7px;
+    overflow-x: auto;
+    overflow-y: visible;
+    scrollbar-width: thin;
+    -ms-overflow-style: auto;
+    padding-bottom: 20px;
+    margin-left: 2px;
+    margin-right: 12px;
+    scroll-behavior: smooth;
+  }
+  
+  .sweetstory-card-grid::-webkit-scrollbar {
+    display: block;
+    height: 6px;
+  }
+  
+  .sweetstory-card-grid::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 3px;
+  }
+  
+  .sweetstory-card-grid::-webkit-scrollbar-thumb {
+    background: #F6DBE0;
+    border-radius: 3px;
+  }
+  
+  .sweetstory-card-grid::-webkit-scrollbar-thumb:hover {
+    background: #F1A8B6;
+  }
+  
+  .sweetstory-card1-grid-item,
+  .sweetstory-card2-grid-item,
+  .sweetstory-card3-grid-item,
+  .sweetstory-card4-grid-item {
+    min-width: 130px;
+    width: 130px;
+    height: 190px;
+    border-radius: 4px;
+    flex-shrink: 0;
+  }
+  
+  .sweetstory-card1-img,
+  .sweetstory-card2-img,
+  .sweetstory-card4-img {
+    width: 130px;
+    height: 120px;
+    border-radius: 4px 4px 0 0;
+  }
+  
+  .sweetstory-card3-img {
+    width: 130px;
+    height: 90px;
+    border-radius: 4px 4px 0 0;
+  }
+  
+  .sweetstory-card1-title,
+  .sweetstory-card2-title,
+  .sweetstory-card3-title,
+  .sweetstory-card4-title {
+    font-size: 8px;
+  }
+  
+  .sweetstory-card1-price,
+  .sweetstory-card2-price,
+  .sweetstory-card3-price,
+  .sweetstory-card4-price {
+    font-size: 9px;
+  }
+  
+  .sweetstory-card1-body,
+  .sweetstory-card2-body,
+  .sweetstory-card3-body,
+  .sweetstory-card4-body {
+    padding: 5px 5px 9px 5px;
+  }
+  
+  .sweetstory-card1-heart,
+  .sweetstory-card2-heart,
+  .sweetstory-card3-heart,
+  .sweetstory-card4-heart {
+    width: 22px;
+    height: 22px;
+    top: 4px;
+    right: 4px;
+  }
+  
+  .sweetstory-card1-heart svg,
+  .sweetstory-card2-heart svg,
+  .sweetstory-card3-heart svg,
+  .sweetstory-card4-heart svg {
+    width: 15px;
+    height: 15px;
+  }
+  
+  .sweetstory-card1-bag,
+  .sweetstory-card2-bag,
+  .sweetstory-card3-bag,
+  .sweetstory-card4-bag {
+    width: 30px;
+    height: 30px;
+    bottom: 4px;
+    right: 4px;
+  }
+  
+  .sweetstory-card1-bag svg,
+  .sweetstory-card2-bag svg,
+  .sweetstory-card3-bag svg,
+  .sweetstory-card4-bag svg {
+    width: 15px;
+    height: 15px;
+  }
+}
+
+/* ===== LANDSCAPE ORIENTATION ADJUSTMENTS ===== */
+
+/* Mobile Landscape (max-height: 500px) */
+@media (max-height: 500px) and (orientation: landscape) {
+  .sweet-story-section {
+    top: 640px;
+    left: 20px;
+    width: calc(100vw - 40px);
+  }
+  
+  .sweet-story-title {
+    font-size: 16px;
+    margin-bottom: 5px;
+  }
+  
+  .sweet-story-tabs {
+    gap: 8px;
+    margin-bottom: 8px;
+    overflow-x: auto;
+    padding-bottom: 3px;
+  }
+  
+  .sweet-tab {
+    font-size: 8px;
+    padding: 2px 1px;
+    height: 18px;
+    white-space: nowrap;
+  }
+  
+  .sweet-viewall {
+    font-size: 7px;
+  }
+  
+  .sweetstory-card-grid {
+    grid-template-columns: repeat(4, 120px);
+    gap: 6px;
+  }
+  
+  .sweetstory-card1-grid-item,
+  .sweetstory-card2-grid-item,
+  .sweetstory-card3-grid-item,
+  .sweetstory-card4-grid-item {
+    width: 120px;
+    height: 160px;
+  }
+  
+  .sweetstory-card1-img,
+  .sweetstory-card2-img,
+  .sweetstory-card4-img {
+    width: 120px;
+    height: 90px;
+  }
+  
+  .sweetstory-card3-img {
+    width: 120px;
+    height: 60px;
+  }
+  
+  .sweetstory-card1-title,
+  .sweetstory-card2-title,
+  .sweetstory-card3-title,
+  .sweetstory-card4-title {
+    font-size: 7px;
+  }
+  
+  .sweetstory-card1-price,
+  .sweetstory-card2-price,
+  .sweetstory-card3-price,
+  .sweetstory-card4-price {
+    font-size: 8px;
+  }
+  
+  .sweetstory-card1-body,
+  .sweetstory-card2-body,
+  .sweetstory-card3-body,
+  .sweetstory-card4-body {
+    padding: 4px 4px 6px 4px;
+  }
+  
+  .sweetstory-card1-heart,
+  .sweetstory-card2-heart,
+  .sweetstory-card3-heart,
+  .sweetstory-card4-heart {
+    width: 18px;
+    height: 18px;
+    top: 2px;
+    right: 2px;
+  }
+  
+  .sweetstory-card1-heart svg,
+  .sweetstory-card2-heart svg,
+  .sweetstory-card3-heart svg,
+  .sweetstory-card4-heart svg {
+    width: 12px;
+    height: 12px;
+  }
+  
+  .sweetstory-card1-bag,
+  .sweetstory-card2-bag,
+  .sweetstory-card3-bag,
+  .sweetstory-card4-bag {
+    width: 24px;
+    height: 24px;
+    bottom: 2px;
+    right: 2px;
+  }
+  
+  .sweetstory-card1-bag svg,
+  .sweetstory-card2-bag svg,
+  .sweetstory-card3-bag svg,
+  .sweetstory-card4-bag svg {
+    width: 12px;
+    height: 12px;
+  }
+}
+
+/* ===== ACCESSIBILITY IMPROVEMENTS ===== */
+
+/* High contrast mode */
+@media (prefers-contrast: high) {
+  .sweet-story-title {
+    color: #000000;
+  }
+  
+  .sweet-tab {
+    color: #000000;
+  }
+  
+  .sweet-tab.active {
+    background: #000000;
+    color: #ffffff;
+  }
+  
+  .sweetstory-card1-grid-item,
+  .sweetstory-card2-grid-item,
+  .sweetstory-card3-grid-item,
+  .sweetstory-card4-grid-item {
+    background: #ffffff;
+    border: 2px solid #000000;
+  }
+  
+  .sweetstory-card1-title,
+  .sweetstory-card2-title,
+  .sweetstory-card3-title,
+  .sweetstory-card4-title,
+  .sweetstory-card1-price,
+  .sweetstory-card2-price,
+  .sweetstory-card3-price,
+  .sweetstory-card4-price {
+    color: #000000;
+  }
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  .sweetstory-card1-grid-item,
+  .sweetstory-card2-grid-item,
+  .sweetstory-card3-grid-item,
+  .sweetstory-card4-grid-item {
+    transition: none;
+  }
+  
+  .sweetstory-card1-grid-item:hover,
+  .sweetstory-card2-grid-item:hover,
+  .sweetstory-card3-grid-item:hover,
+  .sweetstory-card4-grid-item:hover {
+    transform: none;
+  }
+  
+  .sweetstory-card1-heart,
+  .sweetstory-card2-heart,
+  .sweetstory-card3-heart,
+  .sweetstory-card4-heart,
+  .sweetstory-card1-bag,
+  .sweetstory-card2-bag,
+  .sweetstory-card3-bag,
+  .sweetstory-card4-bag {
+    transition: none;
+  }
+  
+  .sweetstory-card1-heart:hover,
+  .sweetstory-card2-heart:hover,
+  .sweetstory-card3-heart:hover,
+  .sweetstory-card4-heart:hover,
+  .sweetstory-card1-bag:hover,
+  .sweetstory-card2-bag:hover,
+  .sweetstory-card3-bag:hover,
+  .sweetstory-card4-bag:hover {
+    transform: none;
+  }
+}
+
+/* ===== PRINT STYLES ===== */
+@media print {
+  .sweet-story-section {
+    position: relative;
+    top: 0;
+    left: 0;
+    width: 100%;
+    margin-bottom: 20px;
+  }
+  
+  .sweet-story-title {
+    color: #000000;
+    font-size: 18px;
+  }
+  
+  .sweet-story-tabs {
+    display: none;
+  }
+  
+  .sweetstory-card-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+  
+  .sweetstory-card1-grid-item,
+  .sweetstory-card2-grid-item,
+  .sweetstory-card3-grid-item,
+  .sweetstory-card4-grid-item {
+    background: #ffffff;
+    border: 1px solid #000000;
+    box-shadow: none;
+    break-inside: avoid;
+  }
+  
+  .sweetstory-card1-title,
+  .sweetstory-card2-title,
+  .sweetstory-card3-title,
+  .sweetstory-card4-title,
+  .sweetstory-card1-price,
+  .sweetstory-card2-price,
+  .sweetstory-card3-price,
+  .sweetstory-card4-price {
+    color: #000000;
+  }
+  
+  .sweetstory-card1-heart,
+  .sweetstory-card2-heart,
+  .sweetstory-card3-heart,
+  .sweetstory-card4-heart,
+  .sweetstory-card1-bag,
+  .sweetstory-card2-bag,
+  .sweetstory-card3-bag,
+  .sweetstory-card4-bag {
+    display: none;
+  }
+}

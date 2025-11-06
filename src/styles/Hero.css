@@ -1,0 +1,431 @@
+/* --- Hero.css --- */
+
+.hero-rb {
+  position: absolute;
+  top: 200px;
+  left: 53px;
+  width: 413px;
+  height: 250px;
+  z-index: 5;
+}
+
+.hero-title {
+  width: 413px;
+  height: 107px;
+  font-family: 'Bricolage Grotesque', sans-serif;
+  font-weight: 300;
+  font-size: 40px;
+  line-height: 100%;
+  letter-spacing: 0;
+  text-transform: uppercase;
+  color: #302100;
+  background: none;
+  opacity: 1;
+  margin: 0 0 10px 0;
+  padding: 0;
+  display: block;
+}
+
+.hero-desc {
+  width: 336px;
+  height: 50px;
+  font-family: 'Bricolage Grotesque', sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 170%;
+  color: #2A110A;
+  opacity: 1;
+  margin: 0 0 20px 0;
+}
+
+.hero-btn {
+  display: inline-block;
+  width: auto;
+  min-width: 150px;
+  height: 48px;
+  border-radius: 6px;
+  background: 
+    linear-gradient(90deg, #F6DBE0 0%, #F6DBE0 50%, transparent 50%, transparent 100%);
+  border: none;
+  cursor: pointer;
+  padding: 0 24px;
+  font-family: 'Bricolage Grotesque', sans-serif;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 158%;
+  color: #441E14;
+  box-shadow: 0 2px 8px 0 rgba(0,0,0,0.02);
+  margin-top: 12px;
+  text-align: left;
+  position: relative;
+  overflow: hidden;
+  transition: all 0.4s cubic-bezier(0.4,0,0.2,1);
+}
+
+/* Pink overlay that will animate */
+.hero-btn::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 50%;
+  height: 100%;
+  background: #F6DBE0;
+  z-index: -1;
+  transition: width 0.4s cubic-bezier(0.4,0,0.2,1);
+}
+
+/* Hover/focus states */
+.hero-btn:hover::before,
+.hero-btn:focus::before {
+  width: 100%;
+}
+
+.hero-btn:hover,
+.hero-btn:focus {
+  box-shadow: 0 8px 32px rgba(241, 168, 182, 0.18);
+  transform: scale(1.04);
+}
+
+.hero-btn-arrow {
+  margin-left: 12px;
+  font-size: 18px;
+  color: #441E14;
+  font-weight: 500;
+  position: relative;
+  top: 1px;
+}
+
+/* ===== RESPONSIVE DESIGN ===== */
+@media (min-width: 2560px) {
+  .hero-rb {
+    top: 380px !important;
+    margin-left: 30px;
+    width: 700px !important;
+    height: 350px;
+  }
+  
+  .hero-title {
+    width: 1800px !important;
+    height: auto;
+    font-size: 110px !important;
+    margin-bottom: 30px !important;
+    margin-left: -10px;
+  }
+  
+  .hero-desc {
+    width: 900px !important;
+    height: auto;
+    font-size: 35px !important;
+    margin-bottom: 40px !important;
+  }
+  
+  .hero-btn {
+    min-width: 500px !important;
+    height: 80px !important;
+    font-size: 40px !important;
+    padding: 0 30px;
+  }
+  
+  .hero-btn-arrow {
+    font-size: 40px !important;
+  }
+  
+}
+@media (min-width: 2560px) and (max-height: 1140px) {
+  .hero-rb {
+    top: 300px !important;
+    left: -50px !important;
+    width: 700px !important;
+    height: 350px;
+  }
+  
+  .hero-title {
+    width: 1800px !important;
+    height: auto;
+    font-size: 70px !important;
+    margin-bottom: 30px !important;
+    margin-left: -9px;
+  }
+  
+  .hero-desc {
+    width: 900px !important;
+    height: auto;
+    font-size: 35px !important;
+    margin-bottom: 40px !important;
+  }
+  
+  .hero-btn {
+    min-width: 500px !important;
+    height: 80px !important;
+    font-size: 40px !important;
+    padding: 0 30px;
+  }
+  
+  .hero-btn-arrow {
+    font-size: 40px !important;
+  }
+  
+}
+
+/* Large Desktop (1400px and above) */
+/* @media (min-width: 1400px)  and (max-width: 2559px) {
+  .hero-rb {
+    top: 200px;
+    left: 90px;
+    width: 300px;
+    height: 100px;
+    
+  }
+  
+  .hero-title {
+    width: 500px;
+    height: auto;
+    font-size: 35px;
+    margin-bottom: 15px;
+  }
+  
+  .hero-desc {
+    width: 420px;
+    height: auto;
+    font-size: 18px;
+    margin-bottom: 25px;
+  }
+  
+  .hero-btn {
+    min-width: 180px;
+    height: 52px;
+    font-size: 18px;
+    padding: 0 28px;
+  }
+  
+  .hero-btn-arrow {
+    font-size: 20px;
+  }
+} */
+
+/* Desktop (1200px - 1399px) */
+@media (min-width: 1200px) and (max-width: 1399px) {
+  .hero-rb {
+    top: 240px;
+    left: 60px;
+    width: 450px;
+    height: 260px;
+  }
+  
+  .hero-title {
+    width: 450px;
+    height: auto;
+    font-size: 44px;
+    margin-bottom: 12px;
+  }
+  
+  .hero-desc {
+    width: 380px;
+    height: auto;
+    font-size: 17px;
+    margin-bottom: 22px;
+  }
+  
+  .hero-btn {
+    min-width: 165px;
+    height: 50px;
+    font-size: 17px;
+    padding: 0 26px;
+  }
+}
+/* Medium Mobile (375px - 480px) */
+@media (min-width: 375px) and (max-width: 480px) {
+  .hero-rb {
+    top: 130px;
+    left: 15px;
+    width: calc(100vw - 30px);
+    height: auto;
+    max-width: 350px;
+  }
+  
+  .hero-title {
+    width: 100%;
+    height: auto;
+    font-size: 22px;
+    margin-bottom: 8px;
+  }
+  
+  .hero-desc {
+    width: 100%;
+    height: auto;
+    font-size: 13px;
+    margin-bottom: 15px;
+  }
+  
+  .hero-btn {
+    min-width: 130px;
+    height: 42px;
+    font-size: 13px;
+    padding: 0 18px;
+  }
+  
+  .hero-btn-arrow {
+    font-size: 15px;
+  }
+}
+
+/* Small Mobile (320px - 374px) */
+@media (min-width: 320px) and (max-width: 374px) {
+  .hero-rb {
+    top: 100px;
+    left: 10px;
+    width: calc(100vw - 20px);
+    height: auto;
+    max-width: 300px;
+  }
+  
+  .hero-title {
+    width: 100%;
+    height: auto;
+    font-size: 20px;
+    margin-bottom: 6px;
+  }
+  
+  .hero-desc {
+    width: 100%;
+    height: auto;
+    font-size: 12px;
+    margin-bottom: 12px;
+  }
+  
+  .hero-btn {
+    min-width: 120px;
+    height: 40px;
+    font-size: 12px;
+    padding: 0 16px;
+  }
+  
+  .hero-btn-arrow {
+    font-size: 14px;
+  }
+}
+
+/* Extra Small Mobile (below 320px) */
+@media (max-width: 319px) {
+  .hero-rb {
+    top: 90px;
+    left: 8px;
+    width: calc(100vw - 16px);
+    height: auto;
+    max-width: 280px;
+  }
+  
+  .hero-title {
+    width: 100%;
+    height: auto;
+    font-size: 18px;
+    margin-bottom: 6px;
+  }
+  
+  .hero-desc {
+    width: 100%;
+    height: auto;
+    font-size: 11px;
+    margin-bottom: 10px;
+  }
+  
+  .hero-btn {
+    min-width: 110px;
+    height: 38px;
+    font-size: 11px;
+    padding: 0 14px;
+  }
+  
+  .hero-btn-arrow {
+    font-size: 13px;
+  }
+}
+
+/* ===== LANDSCAPE ORIENTATION ADJUSTMENTS ===== */
+
+/* Mobile Landscape (max-height: 500px) */
+@media (max-height: 500px) and (orientation: landscape) {
+  .hero-rb {
+    top: 80px;
+    left: 20px;
+    width: 300px;
+    height: auto;
+  }
+  
+  .hero-title {
+    font-size: 20px;
+    margin-bottom: 6px;
+  }
+  
+  .hero-desc {
+    font-size: 12px;
+    margin-bottom: 10px;
+  }
+  
+  .hero-btn {
+    min-width: 110px;
+    height: 36px;
+    font-size: 12px;
+    padding: 0 14px;
+  }
+  
+  .hero-btn-arrow {
+    font-size: 14px;
+  }
+}
+
+/* ===== ACCESSIBILITY IMPROVEMENTS ===== */
+
+/* High contrast mode */
+@media (prefers-contrast: high) {
+  .hero-title {
+    color: #000000;
+  }
+  
+  .hero-desc {
+    color: #000000;
+  }
+  
+  .hero-btn {
+    background: #000000;
+    color: #ffffff;
+  }
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  .hero-btn {
+    transition: none;
+  }
+  
+  .hero-btn:hover, .hero-btn:focus {
+    transform: none;
+  }
+}
+
+/* ===== PRINT STYLES ===== */
+@media print {
+  .hero-rb {
+    position: relative;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: auto;
+    margin-bottom: 20px;
+  }
+  
+  .hero-title {
+    color: #000000;
+    font-size: 24px;
+  }
+  
+  .hero-desc {
+    color: #000000;
+    font-size: 14px;
+  }
+  
+  .hero-btn {
+    display: none;
+  }
+} 
